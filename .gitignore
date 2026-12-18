@@ -1,0 +1,7 @@
+/dist
+/node_modules
+/src/generated
+*.tsbuildinfo
+.env
+
+.DS_Store
